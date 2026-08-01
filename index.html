@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOSTRA - THE CLOTHING BRAND</title>
+
+<!--Link CSS File-->
+<link rel="stylesheet" href="style.css">
+
+<!--Link Google Fonts-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!--Link Font Awesome-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+<!--Offer Marquee Bar-->
+<div class="offer-bar">
+  <div class="offer-track">
+    <span>💥BUY 2 GET 1 FREE</span>
+    <span>🎁LIMITED TIME ONLY</span>
+    <span>💳SECURE CHECKOUT • EASY RETURNS • FAST DELIVERY</span>
+    <span>⚡ NOSTRA • ELEVATE YOUR EVERYDAY STYLE</span>
+    <span>🚀 SHOP THE LATEST COLLECTION BEFORE IT SELLS OUT</span>
+    <span>🌍 SUSTAINABLE FASHION. MADE FOR EVERYDAY STYLE.</span>
+  </div>
+  <i id="offer-close" class="fa-solid fa-xmark"></i>
+</div>
+
+<!--Navigation Bar-->
+<nav class="navbar">
+  <h1 class="logo">NOSTRA</h1>
+  <div class="navbar-links">
+    <p class="navbar-link"><a href="index.html">Home</a></p>
+    <p class="navbar-link"><a href="#new-arrival">New Arrival</a></p>
+    <p class="navbar-link"><a href="#most-wanted">Most Wanted</a></p>
+    <p class="navbar-link"><a href="collections.html">Collections</a></p>
+    <p class="navbar-link"><a href="contact.html">Contact Us</a></p>
+  </div>
+  <div class="navbar-icons">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <div class="navbar-menu-toggle">
+      <i id="side-navbar-activate" class="fa-solid fa-bars"></i>
+    </div>
+  </div>
+</nav>
+
+<!--Side Navbar-->
+<div class="side-navbar">
+  <p class="side-navbar-close-row"><i id="side-navbar-close" class="fa-solid fa-xmark"></i></p>
+  <div class="side-navbar-links">
+    <p class="side-navbar-link"><a href="index.html">Home</a></p>
+    <p class="side-navbar-link"><a href="#new-arrival">New Arrival</a></p>
+    <p class="side-navbar-link"><a href="#most-wanted">Most Wanted</a></p>
+    <p class="side-navbar-link"><a href="collections.html">Collections</a></p>
+    <p class="side-navbar-link"><a href="contact.html">Contact Us</a></p>
+  </div>
+</div>
+<div class="side-navbar-overlay"></div>
+
+<div class="container">
+
+  <!--Slider-->
+  <div class="slider">
+    <div class="slider-blob"></div>
+    <div class="slider-left-button">
+      <i id="slider-left-activate" class="fa-solid fa-angle-left"></i>
+    </div>
+
+   <div class="slider-content">
+      <p class="eyebrow">Premium Fashion for Every Occasion</p>
+      <h1>Elevate your style<svg class="squiggle" viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M0 12 Q 20 2, 40 12 T 80 12 T 120 12 T 160 12 T 200 12" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span> with Nostra</h1>
+      <h4>Discover the Latest Collection</h4>
+      <button class="btn-primary"> Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+</div>
+
+    <div class="slider-image-container">
+      <img class="slider-image active" src="./images/1.jpg" alt="img1">
+      <img class="slider-image" src="./images/2.jpg" alt="img2">
+      <img class="slider-image" src="./images/3.jpg" alt="img3">
+    </div>
+
+    <div class="slider-right-button">
+      <i id="slider-right-activate" class="fa-solid fa-angle-right"></i>
+    </div>
+  </div>
+
+  <!--New Arrivals-->
+  <div class="initial-scroll-animate reveal-scroll-animate">
+    <h2 id="new-arrival" class="section-heading">New Arrivals</h2>
+    <div class="new-arrival">
+      <div class="new-arrival-container">
+        <img src="./images/4.jpg" alt="mens collection">
+        <div class="overlay"></div>
+        <button> Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+      </div>
+      <div class="new-arrival-container">
+        <img src="./images/5.jpg" alt="mens collection">
+        <div class="overlay"></div>
+        <button> Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+      </div>
+      <div class="new-arrival-container">
+        <img src="./images/6.jpg" alt="mens collection">
+        <div class="overlay"></div>
+        <button> Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+      </div>
+      <div class="new-arrival-container">
+        <img src="./images/7.jpg" alt="mens collection">
+        <div class="overlay"></div>
+        <button> Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+      </div>
+    </div>
+  </div>
+
+  <!--Most Wanted-->
+  <div class="initial-scroll-animate reveal-scroll-animate">
+    <h2 id="most-wanted" class="section-heading">Most Wanted</h2>
+    <div class="most-wanted">
+      <div class="most-wanted-container">
+        <img src="./images/8.jpg" alt="Product">
+        <p class="sale-overlay">sale</p>
+        <i class="like-button fa-regular fa-heart"></i>
+      </div>
+      <div class="most-wanted-container">
+        <img src="./images/9.jpg" alt="Product">
+        <p class="sale-overlay">sale</p>
+        <i class="like-button fa-regular fa-heart"></i>
+      </div>
+      <div class="most-wanted-container">
+        <img src="./images/10.jpg" alt="Product">
+        <p class="sale-overlay">sale</p>
+        <i class="like-button fa-regular fa-heart"></i>
+      </div>
+      <div class="most-wanted-container">
+        <img src="./images/11.jpg" alt="Product">
+        <p class="sale-overlay">sale</p>
+        <i class="like-button fa-regular fa-heart"></i>
+      </div>
+      <div class="most-wanted-container">
+        <img src="./images/12.jpg" alt="Product">
+        <p class="sale-overlay">sale</p>
+        <i class="like-button fa-regular fa-heart"></i>
+      </div>
+      <div class="most-wanted-container">
+        <img src="./images/13.jpg" alt="Product">
+        <p class="sale-overlay">sale</p>
+        <i class="like-button fa-regular fa-heart"></i>
+      </div>
+      <div class="most-wanted-container">
+        <img src="./images/14.jpg" alt="Product">
+        <p class="sale-overlay">sale</p>
+        <i class="like-button fa-regular fa-heart"></i>
+      </div>
+      <div class="most-wanted-container">
+        <img src="./images/15.jpg" alt="Product">
+        <p class="sale-overlay">sale</p>
+        <i class="like-button fa-regular fa-heart"></i>
+      </div>
+    </div>
+  </div>
+
+  <!--Limited Offer-->
+  <div class="initial-scroll-animate reveal-scroll-animate">
+    <div class="limited-offer">
+      <div class="limited-offer-img">
+        <img src="./images/16.jpg" alt="Limited offer bundle">
+        <div class="stamp">−45%</div>
+      </div>
+      <div class="limited-offer-text">
+        <h2>Limited Offer</h2>
+        <h4>45% OFF this set for the first 100 customers</h4>
+        <button class="btn-primary"> Shop Now <i class="fa-solid fa-arrow-right"></i> </button>
+      </div>
+    </div>
+  </div>
+
+  <!--Newsletter-->
+  <div class="news">
+    <h2>Join with us</h2>
+    <p>Sign up for first dibs on drops, secret discount codes, and playlist recommendations nobody asked for</p>
+    <form class="news-form" id="news-form">
+      <input class="search" type="email" placeholder="you@email.com" required>
+      <button type="submit"> Subscribe <i class="fa-solid fa-arrow-right"></i> </button>
+    </form>
+    <p class="news-confirm" id="news-confirm">You're on the list! Keep an eye on your inbox</p>
+  </div>
+
+</div>
+
+<!--Footer-->
+<div class="footer">
+  <div class="footer-container">
+    <div class="footer-box-1">
+      <h2 class="headingText">NOSTRA</h2>
+      <p>Clothes with a pulse. Designed for people who'd rather stand out than blend in — one loud print at a time.</p>
+      <div class="footer-icon-container">
+        <i class="icon fa-brands fa-instagram"></i>
+        <i class="icon fa-brands fa-tiktok"></i>
+        <i class="icon fa-brands fa-x-twitter"></i>
+        
+      </div>
+    </div>
+    <div class="footer-box-2">
+      <h4>Shop</h4>
+      <a href="#new-arrival">New Arrival</a>
+      <a href="#most-wanted">Most Wanted</a>
+      <a href="collections.html">Collections</a>
+    </div>
+    <div class="footer-box-2">
+      <h4>Support</h4>
+      <a href="contactus.html">Contact Us</a>
+      <a href="#">Shipping &amp; Returns</a>
+      <a href="#">Size Guide</a>
+    </div>
+  </div>
+  <p class="subtitle">© 2026 NOSTRA. Made loud, on purpose.</p>
+</div>
+
+<!--Link Javascript File-->
+<script src="script.js"></script>
+</body>
+</html>
